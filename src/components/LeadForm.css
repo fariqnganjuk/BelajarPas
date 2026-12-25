@@ -1,0 +1,117 @@
+.leadform-container {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: var(--card-bg);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-offset);
+}
+
+.leadform-header {
+  margin-bottom: 24px;
+}
+
+.leadform-badge {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background-color: rgba(79, 70, 229, 0.1);
+  color: var(--color-visual);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.leadform-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text-color);
+  letter-spacing: -0.02em;
+}
+
+.leadform-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-color);
+  opacity: 0.75;
+  line-height: 1.5;
+}
+
+.leadform-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field {
+  margin-bottom: 20px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+.form-field input {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--bg-color);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-button);
+  color: var(--text-color);
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-field input:focus {
+  border-color: var(--color-visual);
+  box-shadow: 2px 2px 0px var(--color-visual);
+}
+
+.error-input {
+  border-color: var(--color-auditory) !important;
+}
+
+.error-msg {
+  color: var(--color-auditory);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+.privacy-card {
+  background-color: rgba(15, 118, 110, 0.06);
+  border: 1px dashed var(--color-kinesthetic);
+  border-radius: var(--radius-button);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+}
+
+.privacy-note {
+  font-size: 0.85rem;
+  color: var(--text-color);
+  opacity: 0.85;
+  line-height: 1.4;
+}
+
+.leadform-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .leadform-container {
+    margin: 20px 16px;
+    padding: 24px 20px;
+  }
+}

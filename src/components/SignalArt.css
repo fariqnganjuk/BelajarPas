@@ -1,0 +1,41 @@
+.signal-art-container {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signal-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .visual-group {
+    animation: floatVisual 8s ease-in-out infinite;
+  }
+  .auditory-group {
+    animation: floatAuditory 6s ease-in-out infinite;
+  }
+  .kinesthetic-group {
+    animation: floatKinesthetic 10s ease-in-out infinite;
+  }
+}
+
+@keyframes floatVisual {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-3px, -5px); }
+}
+
+@keyframes floatAuditory {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(4px, -3px); }
+}
+
+@keyframes floatKinesthetic {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-2px, 4px); }
+}

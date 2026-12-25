@@ -1,0 +1,49 @@
+.progress-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.progress-text {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.progress-track {
+  position: relative;
+  height: 10px;
+  background-color: var(--card-bg);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 2px 2px 0px var(--border-color);
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--text-color);
+  transition: width 0.3s ease;
+}
+
+.progress-segments {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.progress-segment {
+  flex: 1;
+  border-right: 1px solid rgba(28, 27, 51, 0.2);
+}
+
+.progress-segment:last-child {
+  border-right: none;
+}

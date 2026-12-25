@@ -1,0 +1,40 @@
+.option-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  padding: 14px 16px;
+  background-color: var(--bg-color);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-button);
+  transition: transform 0.1s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  user-select: none;
+}
+
+.option-card:hover {
+  background-color: #F4EFE6;
+  transform: translateY(-2px);
+  box-shadow: 2px 2px 0px var(--border-color);
+}
+
+.option-input {
+  margin-top: 3px;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--text-color);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.option-text {
+  font-family: var(--font-body);
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  line-height: 1.45;
+  color: var(--text-color);
+  flex: 1;
+}
+
+.option-card:focus-within {
+  outline: 2px solid var(--color-visual);
+  outline-offset: 2px;
+}
